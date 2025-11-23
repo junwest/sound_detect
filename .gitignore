@@ -1,0 +1,5 @@
+outputs/
+model_save/
+*.mp4
+*.pth
+*.pt
